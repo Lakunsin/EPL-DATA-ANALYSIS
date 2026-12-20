@@ -9,7 +9,7 @@ This project analyzed **32 seasons** of English Premier League (EPL) data to unc
 - **Average Points to Avoid Relegation**: 39  
 - **Total Goals Scored in EPL**: 33,319  
 - **Most Goals by a team in a Season**: 106 (Manchester City, 2017/18)
-- **Fewest Goals by a team in a Season**: 11 (Sheffield Utd & Derby, 2020/21 and 2007/08 respectively)
+- **Fewest Goals by a team in a Season**: 20 (Sheffield Utd & Derby, 2020/21 and 2007/08 respectively)
 - **Most points to win the league**: 100 (Manchester City, 2017/18)
 - **Fewest points to win the league**: 75 (Manchester Utd, 1996/97)
 - **Goal Difference vs. League Position Correlation**: -0.91, suggests that a higher goal difference is a strong predictor of league position
